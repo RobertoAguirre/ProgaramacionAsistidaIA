@@ -1,3 +1,4 @@
+//Roberto Aguirre, codigo para saber si es mayor de edad
 let edad = 18;
 
 if(edad >= 18){
